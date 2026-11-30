@@ -1,0 +1,6 @@
+{
+  "name": "تقویم حوادث تولد",
+  "description": "تقویم شمسی، کاوشگر وقایع تاریخی، شمارش معکوس تولد، تبدیل تاریخ و یادداشت‌های شخصی بدون تبلیغات",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

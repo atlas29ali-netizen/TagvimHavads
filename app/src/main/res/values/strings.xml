@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">تقویم حوادث تولد</string>
+    <string name="notification_channel_name">یادآورهای تولد و یادداشت‌ها</string>
+    <string name="notification_channel_description">اعلان‌های محلی برای یادآوری سالروز تولد و یادداشت‌های شخصی</string>
+</resources>
